@@ -1,0 +1,187 @@
+[ {
+  "teamName" : "Buffalo Sabres",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007088,
+  "winPercent" : 0.388
+}, {
+  "teamName" : "Hartford Whalers",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007088,
+  "winPercent" : 0.388
+}, {
+  "teamName" : "Minnesota North Stars",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007088,
+  "winPercent" : 0.338
+}, {
+  "teamName" : "New York Islanders",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007088,
+  "winPercent" : 0.312
+}, {
+  "teamName" : "Quebec Nordiques",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007089,
+  "winPercent" : 0.2
+}, {
+  "teamName" : "Toronto Maple Leafs",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007089,
+  "winPercent" : 0.287
+}, {
+  "teamName" : "Vancouver Canucks",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007089,
+  "winPercent" : 0.35
+}, {
+  "teamName" : "Winnipeg Jets",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007089,
+  "winPercent" : 0.325
+}, {
+  "teamName" : "Buffalo Sabres",
+  "image" : "",
+  "year" : "1991",
+  "epochTime" : 1767007089,
+  "winPercent" : 0.388
+}, {
+  "teamName" : "Calgary Flames",
+  "image" : "",
+  "year" : "1991",
+  "epochTime" : 1767007089,
+  "winPercent" : 0.388
+}, {
+  "teamName" : "Buffalo Sabres",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007090,
+  "winPercent" : 0.388
+}, {
+  "teamName" : "Hartford Whalers",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.388
+}, {
+  "teamName" : "Minnesota North Stars",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.338
+}, {
+  "teamName" : "New York Islanders",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.312
+}, {
+  "teamName" : "Quebec Nordiques",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.2
+}, {
+  "teamName" : "Toronto Maple Leafs",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.287
+}, {
+  "teamName" : "Vancouver Canucks",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.35
+}, {
+  "teamName" : "Winnipeg Jets",
+  "image" : "",
+  "year" : "1990",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.325
+}, {
+  "teamName" : "Buffalo Sabres",
+  "image" : "",
+  "year" : "1991",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.388
+}, {
+  "teamName" : "Calgary Flames",
+  "image" : "",
+  "year" : "1991",
+  "epochTime" : 1767007091,
+  "winPercent" : 0.388
+}, {
+  "teamName" : "Hartford Whalers",
+  "image" : "",
+  "year" : "1991",
+  "epochTime" : 1767007093,
+  "winPercent" : 0.325
+}, {
+  "teamName" : "Quebec Nordiques",
+  "image" : "",
+  "year" : "1991",
+  "epochTime" : 1767007093,
+  "winPercent" : 0.25
+}, {
+  "teamName" : "San Jose Sharks",
+  "image" : "",
+  "year" : "1991",
+  "epochTime" : 1767007093,
+  "winPercent" : 0.212
+}, {
+  "teamName" : "Toronto Maple Leafs",
+  "image" : "",
+  "year" : "1991",
+  "epochTime" : 1767007093,
+  "winPercent" : 0.375
+}, {
+  "teamName" : "Edmonton Oilers",
+  "image" : "",
+  "year" : "1992",
+  "epochTime" : 1767007093,
+  "winPercent" : 0.31
+}, {
+  "teamName" : "Hartford Whalers",
+  "image" : "",
+  "year" : "1992",
+  "epochTime" : 1767007094,
+  "winPercent" : 0.31
+}, {
+  "teamName" : "Ottawa Senators",
+  "image" : "",
+  "year" : "1992",
+  "epochTime" : 1767007095,
+  "winPercent" : 0.119
+}, {
+  "teamName" : "San Jose Sharks",
+  "image" : "",
+  "year" : "1992",
+  "epochTime" : 1767007095,
+  "winPercent" : 0.131
+}, {
+  "teamName" : "Tampa Bay Lightning",
+  "image" : "",
+  "year" : "1992",
+  "epochTime" : 1767007095,
+  "winPercent" : 0.274
+}, {
+  "teamName" : "Mighty Ducks of Anaheim",
+  "image" : "",
+  "year" : "1993",
+  "epochTime" : 1767007096,
+  "winPercent" : 0.393
+}, {
+  "teamName" : "Edmonton Oilers",
+  "image" : "",
+  "year" : "1993",
+  "epochTime" : 1767007096,
+  "winPercent" : 0.298
+} ]

@@ -3,6 +3,7 @@ package demo.wrappers;
 import java.time.Instant;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
+import org.openqa.selenium.WebDriver;
 
 import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
@@ -15,5 +16,20 @@ import java.time.Duration;
 public class Wrappers {
     /*
      * Write your selenium wrappers here
-     */
+     */ 
+    WebDriver driver;
+    public Wrappers(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    public void openURL(String url) {
+        driver.get(url);
+    }
+    
+    public void click(By locator) {
+        driver.findElement(locator).click();
+    }
+    
+  
+    
 }
